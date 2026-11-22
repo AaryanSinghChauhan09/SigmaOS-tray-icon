@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-tray-icon Component Wiki
+# SigmaOS-tray-icon Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-tray-icon provides System tray icon host (XAppStatusIcon) for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-tray-icon provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-tray-icon Abstraction
-- Fail-Fast on SigmaOS-tray-icon Initialization Errors
-- Deterministic SigmaOS-tray-icon Setup
-- Clear Abstraction Over SigmaOS-tray-icon APIs
-- Composition over Inheritance for SigmaOS-tray-icon extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-tray-icon Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-tray-icon Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-tray-icon Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-tray-icon APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-tray-icon extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-tray-icon follows a SigmaOS-tray-icon pattern:
+SigmaOS-tray-icon follows a SigmaOS-tray-icon pattern:
 - **SigmaOS-tray-icon Core**: Provides SigmaOS-tray-icon support, SigmaOS-tray-icon management, and SigmaOS-tray-icon tracking
 - **Management**: Supports SigmaOS-tray-icon management, SigmaOS-tray-icon configuration, and SigmaOS-tray-icon lifecycle
 - **Tracking**: Supports SigmaOS-tray-icon status, SigmaOS-tray-icon tracking, and SigmaOS-tray-icon lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-tray-icon follows a SigmaOS-tray-icon pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-tray-icon by given configuration
--  - Register a SigmaOS-tray-icon by given name
--  - Get SigmaOS-tray-icon status and SigmaOS-tray-icon availability
--  - Track SigmaOS-tray-icon management and SigmaOS-tray-icon tracking
+- Manage a SigmaOS-tray-icon by given configuration
+- Register a SigmaOS-tray-icon by given name
+- Get SigmaOS-tray-icon status and SigmaOS-tray-icon availability
+- Track SigmaOS-tray-icon management and SigmaOS-tray-icon tracking
 - Error types for SigmaOS-tray-icon failure scenarios or unsupported SigmaOS-tray-icon types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-tray-icon init, SigmaOS-tray-icon management)
 3. **Assert**: Verify the expected SigmaOS-tray-icon results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-tray-icon initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-tray-icon failure scenarios
 - Unit tests provided for SigmaOS-tray-icon management and configuration
