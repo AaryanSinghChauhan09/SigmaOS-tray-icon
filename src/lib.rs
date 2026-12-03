@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-tray-icon — SigmaOS tray-icon component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-tray-icon — SigmaOS tray-icon component SigmaOS-native component
 //!
 //! Theme/asset registry: name -> resource path with uniqueness and non-empty validation.
 //! Principles: single responsibility, fail-fast, defensive programming,
