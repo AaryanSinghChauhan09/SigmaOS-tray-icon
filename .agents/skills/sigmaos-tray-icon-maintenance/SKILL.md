@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tray-icon-maintenance
-description: Maintain SigmaOS-tray-icon (system): System tray icon host (XAppStatusIcon)
+description: "Maintain SigmaOS-tray-icon (system): System tray icon host (XAppStatusIcon)"
 ---
 
 # SigmaOS-tray-icon Maintenance & Parity Skill
