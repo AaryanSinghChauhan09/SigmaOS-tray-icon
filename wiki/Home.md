@@ -4,7 +4,7 @@ System tray icon host (XAppStatusIcon)
 
 ## Overview
 
-`SigmaOS-tray-icon` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tray-icon` — System tray icon host (XAppStatusIcon). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
