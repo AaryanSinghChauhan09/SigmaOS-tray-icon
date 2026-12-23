@@ -5,7 +5,7 @@ description = "System tray icon host (XAppStatusIcon)"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['tray-icon-manager', 'docklet-host', 'status-icon-protocol']
-upstream_inspirations = ['https://github.com/linuxmint/rhythmbox-tray-icon']
+upstream = ["https://github.com/linuxmint/rhythmbox-tray-icon"]
 [maturity]
 status = "Consolidated"
 test_evidence = "5 tests (4 unit + 1 integration) passing with cargo test --offline"
