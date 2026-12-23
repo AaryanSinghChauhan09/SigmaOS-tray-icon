@@ -2,6 +2,7 @@
 name = "SigmaOS-tray-icon"
 tier = 3
 description = "System tray icon host (XAppStatusIcon)"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['tray-icon-manager', 'docklet-host', 'status-icon-protocol']
 upstream_inspirations = ['https://github.com/linuxmint/rhythmbox-tray-icon']
